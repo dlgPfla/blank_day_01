@@ -11,15 +11,17 @@ React Native CLI: 세팅 복잡, 프로덕션용
 Expo: 빠른 개발 & 학습용, CLI보다 간단
 
 ## 생성
+```bash
 npx create-expo-app blank_day_01
 cd blank_day_01
 npx expo start
+```
 실행 방법:
--npm run android → 에뮬레이터 / 실제 기기
--npm run ios → Mac + Xcode 필요
--npm run web → 브라우저 실행
-
-
+```bash
+npm run android → 에뮬레이터 / 실제 기기
+npm run ios → Mac + Xcode 필요
+npm run web → 브라우저 실행
+```
 ---
 ## 핵심 개념 정리
 
